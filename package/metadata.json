@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "org.gravityryu.lumiwall",
+        "Name": "LumiWall · 视频壁纸",
+        "Description": "在桌面上静音循环播放本地 MP4，可在全屏、最大化或锁屏时暂停。",
+        "Icon": "video-x-generic",
+        "Version": "0.1.0",
+        "License": "BSD-2-Clause",
+        "Authors": [
+            { "Name": "LumiWall contributors" }
+        ]
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
